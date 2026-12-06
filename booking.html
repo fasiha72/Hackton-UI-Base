@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Book a service | Sahulat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+     <header class="site-header">
+        <div class="container">
+
+            <nav class="nav">
+
+                <a href="index.html" class="brand">
+                    <img src="./assets/logo.png"
+                        alt="Sahulat Logo">
+                </a>
+
+                <input type="checkbox" id="nav-toggle">
+
+                <label for="nav-toggle" class="burger">&#9776;</label>
+
+                <div class="menu">
+
+                    <a href="index.html" class="link active">Home</a>
+                    <a href="providers.html" class="link">Providers</a>
+                    <a href="booking.html" class="link">Book a Service</a>
+                    <a href="my-bookings.html" class="link">My Bookings</a>
+
+                    <div class="actions">
+                        <a href="login.html" class="btn btn-outline">Login</a>
+                        <a href="signup.html" class="btn">Get Started</a>
+                        <button class="theme-btn" id="theme-toggle" type="button" aria-label="Switch between light and dark theme">&#9790; Dark</button>
+                    </div>
+
+                </div>
+
+            </nav>
+
+        </div>
+    </header>
+    <main>
+
+        <div class="page-title">
+            <div class="container">
+                <h1>Book a service</h1>
+                <p>Fill in your details.</p>
+            </div>
+        </div>
+        <section>
+            <div class="container">
+                <div class="form-wrap card">
+                  
+                    <form action="#" method="get">
+                        <div class="field"><label for="name">Customer name</label>
+                            <input id="name" name="name" type="text" placeholder="e.g. Fatima Raza" autocomplete="name"
+                                required>
+                        </div>
+                        <div class="field"><label for="phone">Phone number</label>
+                            <input id="phone" name="phone" type="tel" placeholder="03XX XXXXXXX" autocomplete="tel"
+                                required>
+                        </div>
+                        <div class="field"><label for="area">Area</label>
+                            <select id="area" name="area" required>
+                                <option value="">Select your area</option>
+                                <option>Gulshan-e-Iqbal</option>
+                                <option>North Nazimabad</option>
+                                <option>DHA</option>
+                                <option>Clifton</option>
+                                <option>PECHS</option>
+                                <option>Malir</option>
+                            </select>
+                        </div>
+                        <div class="row2">
+                            <div class="field"><label for="date">Booking date</label>
+                                <input id="date" name="date" type="date" required>
+                            </div>
+                            <div class="field"><label for="slot">Time slot</label>
+                                <select id="slot" name="slot" required>
+                                    <option value="">Select a slot</option>
+                                    <option>9:00 AM - 11:00 AM</option>
+                                    <option>11:00 AM - 1:00 PM</option>
+                                    <option>2:00 PM - 4:00 PM</option>
+                                    <option>4:00 PM - 6:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="field"><label for="notes">Additional notes</label>
+                            <textarea id="notes" name="notes"
+                                placeholder="Anything the provider should know, e.g. floor number or gate code"></textarea>
+                        </div>
+                        <button class="btn btn-block" type="submit">Submit Booking</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="grid g-footer">
+                <div>
+                    <p class="logo" style="color:#fff">Sahulat</p>
+                    <p>One app for everyday services: home, health, bills and education.</p>
+                </div>
+                <div>
+                    <h3>Quick links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="providers.html">Providers</a></li>
+                        <li><a href="booking.html">Book a Service</a></li>
+                        <li><a href="my-bookings.html">My Bookings</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="providers.html">Home Services</a></li>
+                        <li><a href="providers.html">Health</a></li>
+                        <li><a href="providers.html">Bills &amp; Top-ups</a></li>
+                        <li><a href="providers.html">Education</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>support@sahulat.example</li>
+                        <li>+92 300 0000000 (sample)</li>
+                        <li>Karachi, Pakistan</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="copy">&copy; 2026 Sahulat. Student UI project for FemHack 2026. All names, numbers and prices are
+                sample content.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

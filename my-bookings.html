@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My bookings | Sahulat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+   <header class="site-header">
+        <div class="container">
+
+            <nav class="nav">
+
+                <a href="index.html" class="brand">
+                    <img src="./assets/logo.png"
+                        alt="Sahulat Logo">
+                </a>
+
+                <input type="checkbox" id="nav-toggle">
+
+                <label for="nav-toggle" class="burger">&#9776;</label>
+
+                <div class="menu">
+
+                    <a href="index.html" class="link active">Home</a>
+                    <a href="providers.html" class="link">Providers</a>
+                    <a href="booking.html" class="link">Book a Service</a>
+                    <a href="my-bookings.html" class="link">My Bookings</a>
+
+                    <div class="actions">
+                        <a href="login.html" class="btn btn-outline">Login</a>
+                        <a href="signup.html" class="btn">Get Started</a>
+                        <button class="theme-btn" id="theme-toggle" type="button" aria-label="Switch between light and dark theme">&#9790; Dark</button>
+                    </div>
+
+                </div>
+
+            </nav>
+
+        </div>
+    </header>
+    <main>
+
+        <div class="page-title">
+            <div class="container">
+                <h1>My bookings</h1>
+                <p>Your upcoming and past bookings in one place.</p>
+            </div>
+        </div>
+        <section>
+            <div class="container">
+                
+                <div class="legend" aria-label="Status guide">
+                    <span class="status s-pending">Pending</span><span class="status s-confirmed">Confirmed</span>
+                    <span class="status s-completed">Completed</span><span class="status s-cancelled">Cancelled</span>
+                </div>
+                <div class="grid g2">
+                    <article class="card">
+                        <div class="b-top">
+                            <div>
+                                <h3>Ayesha Khan</h3><span class="cat">Home Cleaning</span>
+                            </div><span class="status s-pending">Pending</span>
+                        </div>
+                        <dl class="details">
+                            <div>
+                                <dt>Date</dt>
+                                <dd>12 Dec 2026</dd>
+                            </div>
+                            <div>
+                                <dt>Time</dt>
+                                <dd>10:00 AM</dd>
+                            </div>
+                            <div>
+                                <dt>Area</dt>
+                                <dd>Gulshan-e-Iqbal</dd>
+                            </div>
+                            <div>
+                                <dt>Status</dt>
+                                <dd>Pending</dd>
+                            </div>
+                        </dl>
+                    </article>
+                    <article class="card">
+                        <div class="b-top">
+                            <div>
+                                <h3>Imran Siddiqui</h3><span class="cat">Electrician</span>
+                            </div><span class="status s-confirmed">Confirmed</span>
+                        </div>
+                        <dl class="details">
+                            <div>
+                                <dt>Date</dt>
+                                <dd>14 Dec 2026</dd>
+                            </div>
+                            <div>
+                                <dt>Time</dt>
+                                <dd>2:00 PM</dd>
+                            </div>
+                            <div>
+                                <dt>Area</dt>
+                                <dd>DHA</dd>
+                            </div>
+                            <div>
+                                <dt>Status</dt>
+                                <dd>Confirmed</dd>
+                            </div>
+                        </dl>
+                    </article>
+                    <article class="card">
+                        <div class="b-top">
+                            <div>
+                                <h3>Dr. Sana Malik</h3><span class="cat">Home Physiotherapy</span>
+                            </div><span class="status s-completed">Completed</span>
+                        </div>
+                        <dl class="details">
+                            <div>
+                                <dt>Date</dt>
+                                <dd>28 Nov 2026</dd>
+                            </div>
+                            <div>
+                                <dt>Time</dt>
+                                <dd>11:00 AM</dd>
+                            </div>
+                            <div>
+                                <dt>Area</dt>
+                                <dd>PECHS</dd>
+                            </div>
+                            <div>
+                                <dt>Status</dt>
+                                <dd>Completed</dd>
+                            </div>
+                        </dl>
+                    </article>
+                    <article class="card">
+                        <div class="b-top">
+                            <div>
+                                <h3>Rashid Ali</h3><span class="cat">Plumber</span>
+                            </div><span class="status s-cancelled">Cancelled</span>
+                        </div>
+                        <dl class="details">
+                            <div>
+                                <dt>Date</dt>
+                                <dd>20 Nov 2026</dd>
+                            </div>
+                            <div>
+                                <dt>Time</dt>
+                                <dd>4:00 PM</dd>
+                            </div>
+                            <div>
+                                <dt>Area</dt>
+                                <dd>Malir</dd>
+                            </div>
+                            <div>
+                                <dt>Status</dt>
+                                <dd>Cancelled</dd>
+                            </div>
+                        </dl>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="grid g-footer">
+                <div>
+                    <p class="logo" style="color:#fff">Sahulat</p>
+                    <p>One app for everyday services: home, health, bills and education.</p>
+                </div>
+                <div>
+                    <h3>Quick links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="providers.html">Providers</a></li>
+                        <li><a href="booking.html">Book a Service</a></li>
+                        <li><a href="my-bookings.html">My Bookings</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="providers.html">Home Services</a></li>
+                        <li><a href="providers.html">Health</a></li>
+                        <li><a href="providers.html">Bills &amp; Top-ups</a></li>
+                        <li><a href="providers.html">Education</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>support@sahulat.example</li>
+                        <li>+92 300 0000000 (sample)</li>
+                        <li>Karachi, Pakistan</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="copy">&copy; 2026 Sahulat. Student UI project for FemHack 2026. All names, numbers and prices are
+                sample content.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

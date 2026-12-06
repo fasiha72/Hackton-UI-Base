@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login | Sahulat</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+        <div class="container">
+
+            <nav class="nav">
+
+                <a href="index.html" class="brand">
+                    <img src="./assets/logo.png"
+                        alt="Sahulat Logo">
+                </a>
+
+                <input type="checkbox" id="nav-toggle">
+
+                <label for="nav-toggle" class="burger">&#9776;</label>
+
+                <div class="menu">
+
+                    <a href="index.html" class="link active">Home</a>
+                    <a href="providers.html" class="link">Providers</a>
+                    <a href="booking.html" class="link">Book a Service</a>
+                    <a href="my-bookings.html" class="link">My Bookings</a>
+
+                    <div class="actions">
+                        <a href="login.html" class="btn btn-outline">Login</a>
+                        <a href="signup.html" class="btn">Get Started</a>
+                        <button class="theme-btn" id="theme-toggle" type="button" aria-label="Switch between light and dark theme">&#9790; Dark</button>
+                    </div>
+
+                </div>
+
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="auth-section">
+        <div class="auth-card">
+
+            <div class="auth-heading">
+                <h1>Welcome Back!</h1>
+                <p>Login to your Sahulat account</p>
+            </div>
+
+            <form action="#" method="post">
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+                </div>
+
+                <div class="auth-options">
+                    <label class="remember-label">
+                        <input type="checkbox" name="remember">
+                        Remember me
+                    </label>
+
+                    <a href="#">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="btn btn-primary auth-btn">
+                    Login
+                </button>
+
+            </form>
+
+            <p class="auth-switch">
+                Don't have an account?
+                <a href="signup.html">Create Account</a>
+            </p>
+
+            <a href="index.html" class="back-home">← Back to Home</a>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Sahulat. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
